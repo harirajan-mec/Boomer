@@ -1,0 +1,18 @@
+# Flutter
+.flutter-plugins
+.flutter-plugin-dependencies
+.packages
+.dart_tool/
+build/
+
+# IDE specific
+.idea/
+.vscode/
+.history/
+*.iml
+
+# Firebase
+.firebase/
+
+# Misc
+pubspec.lock
